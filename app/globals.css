@@ -193,9 +193,12 @@ main {
   justify-content: center;
   gap: 25px;
   padding: 0 22px;
+  border: 0;
   border-radius: 4px;
   font-size: 12px;
   font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
   transition: transform 160ms ease, background 160ms ease;
 }
 

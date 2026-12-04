@@ -50,7 +50,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
         <div className={`product-detail__art product-detail__art--${product.tone}`}>
           <Image
             className="product-detail__image"
-            src={product.image}
+            src={`/shipyard${product.image}`}
             alt={product.imageAlt}
             fill
             preload

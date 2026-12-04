@@ -12,7 +12,7 @@ export default function ProductCard({ product }: ProductCardProps) {
       <div className={`product-card__art product-card__art--${product.tone}`}>
         <Image
           className="product-card__image"
-          src={product.image}
+          src={`/shipyard${product.image}`}
           alt={product.imageAlt}
           fill
           sizes="(max-width: 620px) 50vw, (max-width: 1200px) 33vw, 360px"
