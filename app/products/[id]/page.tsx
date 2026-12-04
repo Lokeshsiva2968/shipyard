@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getProduct, products } from "../../data/products";
@@ -8,6 +10,23 @@ type ProductPageProps = {
 
 export function generateStaticParams() {
   return products.map((product) => ({ id: product.id }));
+}
+
+export async function generateMetadata({ params }: ProductPageProps): Promise<Metadata> {
+  const { id } = await params;
+  const product = getProduct(id);
+
+  if (!product) {
+    return {
+      title: "Product not found | ShipYard",
+      description: "We couldn’t find that product in the ShipYard collection.",
+    };
+  }
+
+  return {
+    title: `${product.name} | ShipYard`,
+    description: product.description,
+  };
 }
 
 export default async function ProductPage({ params }: ProductPageProps) {
@@ -29,8 +48,15 @@ export default async function ProductPage({ params }: ProductPageProps) {
       </nav>
       <article className="product-detail">
         <div className={`product-detail__art product-detail__art--${product.tone}`}>
+          <Image
+            className="product-detail__image"
+            src={product.image}
+            alt={product.imageAlt}
+            fill
+            preload
+            sizes="(max-width: 620px) calc(100vw - 36px), (max-width: 1200px) 50vw, 600px"
+          />
           <span className="product-detail__art-label">SHIPYARD · FIELD GOODS</span>
-          <span className="product-detail__icon" aria-hidden="true">{product.icon}</span>
           <span className="product-detail__art-index">NO. {String(products.indexOf(product) + 1).padStart(2, "0")}</span>
         </div>
         <div className="product-detail__content">

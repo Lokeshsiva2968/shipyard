@@ -1,0 +1,34 @@
+Product photo sources
+
+The Unsplash photos are distributed under the Unsplash License:
+https://unsplash.com/license
+
+wave-runner.webp
+https://images.unsplash.com/photo-1502680390469-be75c86b636f
+
+summit-trail-pack.webp
+https://images.unsplash.com/photo-1553062407-98eeb64c6a62
+
+coastal-shell.webp
+https://images.unsplash.com/photo-1544923246-77307dd654cb
+
+harbor-bottle.webp
+https://images.unsplash.com/photo-1602143407151-7111542de6e8
+
+salt-air-speaker.webp
+https://images.unsplash.com/photo-1608043152269-423dbba4e7e1
+
+The following Wikimedia Commons photos are licensed under CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+beacon-headlamp.jpg
+"Zebralight H600Fc Mk IV headlamp in a GITD silicone holder" by Siarhei Besarab
+https://commons.wikimedia.org/wiki/File:Zebralight_H600Fc_Mk_IV_headlamp_in_a_GITD_silicone_holder.jpg
+
+dockside-chair.jpg
+"Helinox Ground Chair 1" by PsamatheM
+https://commons.wikimedia.org/wiki/File:Helinox_Ground_Chair_1.jpg
+
+tideway-dry-bag.jpg
+"Ortlieb Atrack, OutDoor 2018, Friedrichshafen" by Matti Blume
+https://commons.wikimedia.org/wiki/File:Ortlieb_Atrack,_OutDoor_2018,_Friedrichshafen_(1X7A9931)_(cropped).jpg
