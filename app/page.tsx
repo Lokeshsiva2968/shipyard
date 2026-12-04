@@ -1,7 +1,13 @@
-import ProductCard from "./components/ProductCard";
+import type { Metadata } from "next";
+import ProductGrid from "./components/ProductGrid";
 import { products } from "./data/products";
 
 const categories = [...new Set(products.map((product) => product.category))];
+
+export const metadata: Metadata = {
+  title: "ShipYard | Outdoor Gear for the Get-Out-There",
+  description: "Thoughtful outdoor essentials for open water, open trails, and open weekends.",
+};
 
 export default function Home() {
   return (
@@ -48,11 +54,7 @@ export default function Home() {
             <span className="category-chip" key={category}>{category}</span>
           ))}
         </div>
-        <div className="product-grid">
-          {products.map((product) => (
-            <ProductCard key={product.id} product={product} />
-          ))}
-        </div>
+        <ProductGrid products={products} />
       </section>
 
       <section className="closing-note" aria-label="Our promise">

@@ -5,8 +5,9 @@ export type Product = {
   category: string;
   description: string;
   material: string;
+  image: string;
+  imageAlt: string;
   badge: string;
-  icon: string;
   tone: "sand" | "ocean" | "coral" | "forest" | "sun" | "stone" | "sky" | "plum";
   highlights: string[];
 };
@@ -19,8 +20,9 @@ export const products: Product[] = [
     category: "Water",
     description: "A lightweight, quick-drying board built for long days chasing the coast.",
     material: "Recycled marine-grade foam",
+    image: "/products/wave-runner.webp",
+    imageAlt: "Surfer riding a wave on a board",
     badge: "Bestseller",
-    icon: "🌊",
     tone: "ocean",
     highlights: ["Stable 8 ft shape", "Reinforced fin box", "Includes carry strap"],
   },
@@ -31,8 +33,9 @@ export const products: Product[] = [
     category: "Trail",
     description: "A weather-ready daypack with room for the essentials and nothing extra.",
     material: "Recycled ripstop nylon",
+    image: "/products/summit-trail-pack.webp",
+    imageAlt: "Dark daypack standing on a floor",
     badge: "Trail tested",
-    icon: "🎒",
     tone: "forest",
     highlights: ["24 L capacity", "Water-resistant shell", "Padded breathable back"],
   },
@@ -43,8 +46,9 @@ export const products: Product[] = [
     category: "Apparel",
     description: "A packable outer layer for salt spray, sudden showers, and cool mornings.",
     material: "Recycled 3-layer shell",
+    image: "/products/coastal-shell.webp",
+    imageAlt: "Person wearing a dark jacket outdoors",
     badge: "New arrival",
-    icon: "🧥",
     tone: "coral",
     highlights: ["Windproof construction", "Adjustable hood", "Packs into its own pocket"],
   },
@@ -55,8 +59,9 @@ export const products: Product[] = [
     category: "Everyday",
     description: "Cold water stays cold from the trailhead to the last light on the water.",
     material: "Double-wall stainless steel",
+    image: "/products/harbor-bottle.webp",
+    imageAlt: "Reusable green water bottle",
     badge: "Everyday essential",
-    icon: "🧴",
     tone: "sky",
     highlights: ["750 ml capacity", "Keeps drinks cold for 24 hours", "Leakproof twist cap"],
   },
@@ -67,8 +72,9 @@ export const products: Product[] = [
     category: "Camp",
     description: "A dependable hands-free light for setting up after sunset or before sunrise.",
     material: "Recycled ABS and silicone",
+    image: "/products/beacon-headlamp.jpg",
+    imageAlt: "Compact headlamp with a silicone holder",
     badge: "Staff pick",
-    icon: "🔦",
     tone: "sun",
     highlights: ["Three brightness modes", "USB-C rechargeable", "Water-resistant design"],
   },
@@ -79,8 +85,9 @@ export const products: Product[] = [
     category: "Camp",
     description: "A comfortable, fold-flat seat made for campfires, beaches, and boat docks.",
     material: "Powder-coated aluminum",
+    image: "/products/dockside-chair.jpg",
+    imageAlt: "Portable camping chair at a campsite",
     badge: "Made to roam",
-    icon: "🪑",
     tone: "stone",
     highlights: ["Folds in seconds", "Supports up to 300 lb", "Carry sleeve included"],
   },
@@ -91,8 +98,9 @@ export const products: Product[] = [
     category: "Water",
     description: "Keep a change of clothes and your small essentials dry on every crossing.",
     material: "Recycled waterproof polyester",
+    image: "/products/tideway-dry-bag.jpg",
+    imageAlt: "Waterproof outdoor pack with carrying straps",
     badge: "Water ready",
-    icon: "🛶",
     tone: "plum",
     highlights: ["10 L roll-top capacity", "Welded waterproof seams", "Clip-on shoulder strap"],
   },
@@ -103,8 +111,9 @@ export const products: Product[] = [
     category: "Everyday",
     description: "Pocket-sized sound with a rugged build for the beach and the campsite.",
     material: "Recycled plastic and woven mesh",
+    image: "/products/salt-air-speaker.webp",
+    imageAlt: "Portable wireless speaker on a wooden surface",
     badge: "Weekend favorite",
-    icon: "🔊",
     tone: "sand",
     highlights: ["12-hour battery life", "Dust and splash resistant", "Pairs with a second speaker"],
   },
